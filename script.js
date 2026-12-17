@@ -13,15 +13,28 @@ function displayLinks() {
 
     savedLinks.forEach((link) => {
         shortenedLinks.innerHTML += `
-<p>Original: ${link.originalURL} </p>
-  <p>
-    Shortened: ${link.shortURL} 
-    <button class="btn btn-sm btn-warning rounded-pill" onclick="navigator.clipboard.writeText('${link.shortURL}')">
-      Copy
-    </button>
-    <hr class="border border-primary border-2 opacity-100">
-  </p>
-`;     
+            <p>Original: ${link.originalURL}</p>
+            <p>
+                Shortened: ${link.shortURL} 
+                <button class="btn btn-primary btn-sm ms-2" onclick="copyLink(this, '${link.shortURL}')">
+                    Copy
+                </button>
+            </p>
+            <hr>
+        `;
+    });
+}
+
+// Copy URL and temporarily update button text
+function copyLink(button, shortURL) {
+    navigator.clipboard.writeText(shortURL).then(() => {
+        button.textContent = "Copied!";
+        button.classList.replace("btn-primary", "btn-success");
+
+        setTimeout(() => {
+            button.textContent = "Copy";
+            button.classList.replace("btn-success", "btn-primary");
+        }, 2000);
     });
 }
 
