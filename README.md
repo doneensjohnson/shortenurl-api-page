@@ -1,8 +1,8 @@
 #Reflection - Shortened URL using Bitly API Challenge
 
-# [Original Github for Commits] (https://github.com/doneensjohnson/url-shortening-api-landing-page)
-# [Final Site] (https://shortenurl-api-page.vercel.app/)
-# [Presentation] (https://docs.google.com/presentation/d/1eagVD2pjdLAyCW2OKC6TLJg-pkSsKHEGp5iA_keESmU/present?slide=id.gc6f80d1ff_0_0)
+- [Original Github for Commits](https://github.com/doneensjohnson/url-shortening-api-landing-page)
+- [Final Site](https://shortenurl-api-page.vercel.app/)
+- [Presentation](https://docs.google.com/presentation/d/1eagVD2pjdLAyCW2OKC6TLJg-pkSsKHEGp5iA_keESmU/present?slide=id.gc6f80d1ff_0_0)
 
 I decided to work with the URL Shortening API challenge, because no one else selected it. Somebody had to represent it! Although the landing page seemed to have many design pieces to create, I did not run from it because I needed the practice with design. This challenge allowed me to see how far I've come with designing a page. I only had two visible issues with positioning the backgrounds and information cards, but they were not major enough to cry over. 
 
